@@ -7,7 +7,7 @@ Outside of code: books 📚 and the gym 🏋️
 
 ### Tech stack
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,bash,linux,git,docker,postgresql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,c,java,bash,linux,git,docker,postgresql&theme=dark" />
 
 ### Contacts
 
